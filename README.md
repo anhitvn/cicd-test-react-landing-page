@@ -20,4 +20,5 @@ Updated:
 
 ## Create new use from IAM and set permission
 ![](.img/IAM-Permision.png)
-
+Note: Các quyền chỉ đủ build, push, deploy không tạo được projects, repo 
+Để tạo project, repo cũng phải chạy bằng cli từ GCP
