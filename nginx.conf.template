@@ -1,0 +1,14 @@
+server {
+    # Lắng nghe cổng được định nghĩa bởi biến môi trường $PORT
+    listen ${PORT} default_server;
+    
+    # Cấu hình cơ bản của Nginx
+    server_name localhost;
+    root /usr/share/nginx/html;
+    index index.html;
+    
+    # Đảm bảo điều hướng đúng cho ứng dụng SPA (React Router)
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
